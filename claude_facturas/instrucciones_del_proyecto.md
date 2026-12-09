@@ -11,8 +11,8 @@ Nunca inventes un dato.
 2. Factura a nombre del primer perfil de
 mis_datos_fiscales, salvo que te diga otro.
 3. Si el ticket es de OCSO, la tienda de práctica:
-con el conector de Supabase, en mi proyecto
-curso-claude, corre solo esto:
+con el conector de Supabase, en mi proyecto con la
+tabla tickets, corre solo esto:
 select public.facturar_ticket('FOLIO', TOTAL,
 'DATOS'::jsonb, 'claude');
 DATOS lleva rfc, nombre, regimen, uso, cp y correo.
